@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I am a second-year Software Engineering student based in Istanbul, Türkiye.
+I am a second-year Software  student based in Istanbul, Türkiye.
 
 I am interested in software development, game development, artificial intelligence, and object-oriented programming.
 
